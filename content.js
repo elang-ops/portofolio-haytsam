@@ -87,6 +87,22 @@ window.PORTFOLIO_CONTENT = {
         "repo": ""
       },
       {
+        "id": "p1796034348869",
+        "title": "Web Jadwal Harian",
+        "category": "Website Management Harian",
+        "year": "2026",
+        "summary": "Website untuk  memanagement jadwal ",
+        "description": "Website yang dibangun dengan rekomendasi pinterest dan dibangun dari index.html",
+        "stack": [
+          "pinterest",
+          "Gemini",
+          "Claude AI",
+          "Index.html"
+        ],
+        "link": "https://elang-ops.github.io/jadwal-harian/",
+        "repo": ""
+      },
+      {
         "id": "p2",
         "title": "WebGIS Contoh",
         "category": "Peta",
