@@ -163,7 +163,7 @@ window.PORTFOLIO_CONTENT = {
     ]
   },
   "skills": {
-    "title": "Alat yang saya paka",
+    "title": "Alat yang saya pakai",
     "groups": [
       {
         "group": "Pengembangan web",
